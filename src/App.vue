@@ -1,9 +1,9 @@
 <script setup>
-import { RouterLink, RouterView } from 'vue-router'
+// import { RouterLink, RouterView } from 'vue-router'
 import GameMain from './components/GameMain.vue'
 </script>
 
 <template>
     <GameMain />
-    <RouterView />
+    <!-- <RouterView /> -->
 </template>
